@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.duckdb*
+*.part
+dashboard/.git/
+dashboard/.openai/
+dashboard/.sites-runtime/
+.DS_Store
+data/lab/
+redash/local/
+redash/.env

@@ -1,0 +1,20 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MarketPulse · Лаборатория событий</title><link rel="stylesheet" href="/lab.css"><script defer src="/app.js"></script></head>
+<body><header><b>MarketPulse</b><span>Локальная лаборатория событий</span></header>
+<main><h1>От карточки до строки в SQL</h1><p>Демонстрационный каталог. Откройте недоступный товар, выберите замену и посмотрите, как действия попадают в журнал. Покупки тестовые.</p>
+<section class="settings"><label>Профиль посетителя <select id="profile"><option value="treatment">Пример для тестовой группы</option><option value="control">Пример для контроля</option></select></label>
+<label><input type="checkbox" id="duplicate"> Дублировать доставку следующего клика или заказа</label>
+<label><input type="checkbox" id="drop"> Потерять следующий показ при доставке</label>
+<button id="visit">Повторить вход на карточку</button></section>
+<div class="columns"><section class="panel"><span class="small" id="identity">Подключение…</span><h2>Настольная лампа «Линия»</h2><p>Товар lamp-0 · нет в наличии</p>
+<div id="block" hidden><h3>Доступные альтернативы</h3><div class="items">
+<button data-item="lamp-1">Открыть «Дугу»</button><button data-item="lamp-2">Открыть «Точку»</button><button data-item="lamp-3">Открыть «Луч»</button></div></div>
+<div id="selection" hidden><p id="chosen"></p><button class="primary" id="order">Заказать выбранную лампу</button></div>
+<hr><p>Другой товар из общего каталога доступен в обоих вариантах.</p><button id="common">Тестовый заказ кружки</button>
+<p id="status" role="status"></p></section>
+<section class="panel"><h2>Проверка доставки</h2><p>Одинаковые действия 12 синтетических посетителей проигрываются в двух журналах. Во втором теряются два показа и повторно доставляется один заказ.</p><button class="primary" id="replay">Запустить контрольный прогон</button><p id="result" role="status"></p>
+<label>Журнал для просмотра <select id="run"><option value="manual">Мои действия</option><option value="clean">Контрольный прогон без сбоев</option><option value="faults">Контрольный прогон со сбоями</option></select></label></section></div>
+<section class="panel"><h2>Назначенные посетители и покупки</h2><p>До завершения семи суток покупатели показаны предварительно. В итоговый показатель входят только дозревшие назначения.</p>
+<div class="scroll" id="groups"></div><h3>Сверка с эталонным журналом</h3><div class="scroll" id="quality"></div></section>
+<section class="panel"><h2>Последние 16 действий</h2><p>Ноль доставок означает потерю. Две доставки с одним ключом видны как повтор.</p><div class="scroll" id="trace"></div></section>
+</main></body></html>

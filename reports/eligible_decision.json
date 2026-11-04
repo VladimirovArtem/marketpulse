@@ -1,0 +1,103 @@
+{
+  "cohorts": {
+    "all_unavailable": {
+      "visitors": 546386,
+      "buyers": 891,
+      "conversion": 0.0016307152818703262,
+      "ci95": [
+        0.0015271746554062471,
+        0.0017412635974950672
+      ],
+      "daily_eligible_visitors": 4139.287878787879,
+      "all_entries": 576281,
+      "full_daily": 4145.906474820144,
+      "first_day": "2015-05-03",
+      "last_mature_day": "2015-09-11",
+      "last_day": "2015-09-18",
+      "days": 132,
+      "all_days": 139
+    },
+    "one_fresh": {
+      "visitors": 449941,
+      "buyers": 728,
+      "conversion": 0.0016179899142331994,
+      "ci95": [
+        0.0015047309114331418,
+        0.0017397589111139175
+      ],
+      "daily_eligible_visitors": 3408.6439393939395,
+      "all_entries": 477796,
+      "full_daily": 3437.3812949640287,
+      "first_day": "2015-05-03",
+      "last_mature_day": "2015-09-11",
+      "last_day": "2015-09-18",
+      "days": 132,
+      "all_days": 139
+    },
+    "three_any_age": {
+      "visitors": 465110,
+      "buyers": 780,
+      "conversion": 0.0016770226398056373,
+      "ci95": [
+        0.0015634755445448356,
+        0.001798801213153312
+      ],
+      "daily_eligible_visitors": 3523.560606060606,
+      "all_entries": 493070,
+      "full_daily": 3547.26618705036,
+      "first_day": "2015-05-03",
+      "last_mature_day": "2015-09-11",
+      "last_day": "2015-09-18",
+      "days": 132,
+      "all_days": 139
+    },
+    "three_fresh": {
+      "visitors": 435533,
+      "buyers": 717,
+      "conversion": 0.0016462587220715766,
+      "ci95": [
+        0.0015301739038464741,
+        0.0017711345549389576
+      ],
+      "daily_eligible_visitors": 3299.492424242424,
+      "all_entries": 462565,
+      "full_daily": 3327.8057553956833,
+      "first_day": "2015-05-03",
+      "last_mature_day": "2015-09-11",
+      "last_day": "2015-09-18",
+      "days": 132,
+      "all_days": 139
+    }
+  },
+  "assumptions": {
+    "cost": 360000,
+    "buyer_margin": 1200,
+    "horizon_days": 365,
+    "test_days": 90
+  },
+  "alpha": 0.05,
+  "power": 0.8,
+  "allocation": "50/50",
+  "followup_days": 7,
+  "eligible_rollout": 1204314.7348484849,
+  "incremental_buyers_to_break_even": 300.0,
+  "absolute_break_even": 0.0002491043174338833,
+  "relative_break_even": 0.1513154123918152,
+  "ten_percent": {
+    "relative_lift": 0.1,
+    "extra_per_10000": 1.6462587220715768,
+    "n_per_group": 999487,
+    "enrollment_days": 606,
+    "total_days": 613
+  },
+  "break_even": {
+    "relative_lift": 0.1513154123918152,
+    "extra_per_10000": 2.491043174338833,
+    "n_per_group": 447174,
+    "enrollment_days": 272,
+    "total_days": 279
+  },
+  "ten_percent_margin": 237913.63636363635,
+  "deadline_n_per_arm": 136928,
+  "deadline_lift": 0.2815901174079427
+}

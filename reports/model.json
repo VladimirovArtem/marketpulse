@@ -1,0 +1,137 @@
+{
+  "selected": "gradient_boosting",
+  "models": [
+    {
+      "model": "logistic",
+      "validation": {
+        "average_precision": 0.07990947695875822,
+        "roc_auc": 0.795935492840554,
+        "brier": 0.006205552606268122,
+        "log_loss": 0.035648529644670864,
+        "prevalence": 0.006392229877182999,
+        "top_decile_lift": 3.6300978430595414
+      },
+      "test": {
+        "average_precision": 0.07628580935009256,
+        "roc_auc": 0.7948620825087782,
+        "brier": 0.006607426452080667,
+        "log_loss": 0.03988242322276714,
+        "prevalence": 0.006590163333394438,
+        "top_decile_lift": 3.926822100321805
+      }
+    },
+    {
+      "model": "gradient_boosting",
+      "validation": {
+        "average_precision": 0.10899200703019364,
+        "roc_auc": 0.8276775835850207,
+        "brier": 0.0059369748996863205,
+        "log_loss": 0.0321431118909945,
+        "prevalence": 0.006392229877182999,
+        "top_decile_lift": 4.550586938978211
+      },
+      "test": {
+        "average_precision": 0.1046299006965807,
+        "roc_auc": 0.8169341322897485,
+        "brier": 0.0061815968815563645,
+        "log_loss": 0.03325876270176075,
+        "prevalence": 0.006590163333394438,
+        "top_decile_lift": 4.524885914892659
+      }
+    }
+  ],
+  "baseline": {
+    "average_precision": 0.006590163333394438,
+    "roc_auc": 0.5,
+    "brier": 0.006547013807526903,
+    "log_loss": 0.03968573139528239,
+    "prevalence": 0.006590163333394438,
+    "top_decile_lift": null
+  },
+  "calibration": [
+    {
+      "lower": 0,
+      "upper": 0.005,
+      "n": 198385,
+      "predicted": 0.0015660163090073166,
+      "observed": 0.0011845653653249995
+    },
+    {
+      "lower": 0.005,
+      "upper": 0.01,
+      "n": 49223,
+      "predicted": 0.007817165238215396,
+      "observed": 0.00759807407106434
+    },
+    {
+      "lower": 0.01,
+      "upper": 0.02,
+      "n": 68799,
+      "predicted": 0.013876004913393332,
+      "observed": 0.013183331153069085
+    },
+    {
+      "lower": 0.02,
+      "upper": 0.05,
+      "n": 8931,
+      "predicted": 0.027203107826927423,
+      "observed": 0.030455716045235694
+    },
+    {
+      "lower": 0.05,
+      "upper": 0.1,
+      "n": 862,
+      "predicted": 0.068136856166758,
+      "observed": 0.06844547563805105
+    },
+    {
+      "lower": 0.1,
+      "upper": 0.2,
+      "n": 414,
+      "predicted": 0.14414098877743925,
+      "observed": 0.12318840579710146
+    },
+    {
+      "lower": 0.2,
+      "upper": 0.5,
+      "n": 381,
+      "predicted": 0.3206906691129555,
+      "observed": 0.28083989501312334
+    },
+    {
+      "lower": 0.5,
+      "upper": 1,
+      "n": 311,
+      "predicted": 0.6376504659307942,
+      "observed": 0.4887459807073955
+    }
+  ],
+  "split": {
+    "train_before": "2015-07-24 00:00:00",
+    "validation_before": "2015-08-21 00:00:00",
+    "test_through": "2015-09-18 02:29:33.461000",
+    "train_available": 1063112,
+    "train_used": 250000,
+    "validation": 362002,
+    "test": 327306,
+    "purged": 46
+  },
+  "features": [
+    "hour",
+    "weekday",
+    "previous_sessions",
+    "previous_views",
+    "previous_purchase_sessions",
+    "available",
+    "category"
+  ],
+  "train_sampling": "Uniform cap of 250,000; seed=42",
+  "prediction_moment": "First view of a session whose entry event is view",
+  "target": "Any purchase during that complete session; not treatment response",
+  "limitations": [
+    "Returning visitor IDs may cross temporal splits; this matches deployment to returning users.",
+    "Default models; no hyperparameter search. Selection uses validation average precision only.",
+    "Probabilities are not calibrated on an additional held-out calibration set; inspect reliability bins.",
+    "Availability is associative. Prediction is not uplift or incremental purchase probability."
+  ]
+}

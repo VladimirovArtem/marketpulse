@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Исследование покупательских сессий Retailrocket. Воронка покупок, доступность товаров и планирование эксперимента.">
+  <title>MarketPulse — аналитика покупок</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#app">Перейти к содержанию</a>
+  <header class="masthead">
+    <div class="mast-inner">
+      <a class="brand" href="#overview" aria-label="MarketPulse — обзор"><span class="mark" aria-hidden="true">m·p</span>MarketPulse</a>
+      <button class="menu-toggle" type="button" aria-controls="chapters" aria-expanded="false">Разделы</button>
+      <nav id="chapters" aria-label="Разделы исследования">
+        <a class="nav" href="#overview" data-page="overview"><span>01</span>Обзор</a>
+        <a class="nav" href="#availability" data-page="availability"><span>02</span>Доступность</a>
+        <a class="nav" href="#experiments" data-page="experiments"><span>03</span>Эксперименты</a>
+        <a class="nav" href="#model" data-page="model"><span>04</span>Модель</a>
+      </nav>
+      <details class="exports"><summary>Материалы <span aria-hidden="true">↓</span></summary>
+        <div class="export-list"><a href="research.md" download>Скачать исследование <small>MD</small></a><a href="results.json" download>Скачать результаты <small>JSON</small></a></div>
+      </details>
+    </div>
+  </header>
+  <main><div id="app" tabindex="-1"></div></main>
+  <footer><span>MarketPulse · учебное исследование</span><a href="https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset" target="_blank" rel="noopener">Данные Retailrocket ↗</a><span>Время UTC · CC BY-NC-SA 4.0</span></footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

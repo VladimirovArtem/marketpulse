@@ -1,0 +1,13 @@
+[project]
+name = "marketpulse-analytics"
+version = "1.0.0"
+description = "Retailrocket product analytics and an auditable experiment lab"
+requires-python = ">=3.11"
+dependencies = ["duckdb>=1.3,<3", "pandas>=2.2,<4", "numpy>=2,<3", "scipy>=1.14,<2", "scikit-learn>=1.5,<2", "joblib>=1.4", "threadpoolctl>=3.5"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

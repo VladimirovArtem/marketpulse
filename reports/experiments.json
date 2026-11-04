@@ -1,0 +1,232 @@
+{
+  "seed": 20261029,
+  "repetitions": 2000,
+  "alpha": 0.05,
+  "aa": {
+    "naive_sessions": {
+      "rate": 0.291,
+      "ci": [
+        0.27150886032983435,
+        0.31129246543372924
+      ],
+      "significant": 582
+    },
+    "user_clustered": {
+      "rate": 0.031,
+      "ci": [
+        0.024257462141641817,
+        0.03954072820817342
+      ],
+      "significant": 62
+    },
+    "users_per_group": 10000,
+    "population_users": 1407433,
+    "histogram": {
+      "edges": [
+        0.0,
+        0.05,
+        0.1,
+        0.15000000000000002,
+        0.2,
+        0.25,
+        0.30000000000000004,
+        0.35000000000000003,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6000000000000001,
+        0.65,
+        0.7000000000000001,
+        0.75,
+        0.8,
+        0.8500000000000001,
+        0.9,
+        0.9500000000000001,
+        1.0
+      ],
+      "naive": [
+        582,
+        137,
+        119,
+        99,
+        93,
+        64,
+        85,
+        71,
+        65,
+        73,
+        71,
+        87,
+        63,
+        62,
+        51,
+        59,
+        57,
+        44,
+        62,
+        56
+      ],
+      "clustered": [
+        62,
+        92,
+        105,
+        113,
+        129,
+        140,
+        147,
+        119,
+        113,
+        102,
+        114,
+        97,
+        94,
+        80,
+        103,
+        88,
+        81,
+        72,
+        70,
+        79
+      ]
+    }
+  },
+  "power": [
+    {
+      "n_per_group": 249871,
+      "fraction": 0.25,
+      "rate": 0.299,
+      "ci": [
+        0.27933639462131776,
+        0.3194342583857458
+      ],
+      "significant": 598
+    },
+    {
+      "n_per_group": 499743,
+      "fraction": 0.5,
+      "rate": 0.491,
+      "ci": [
+        0.469128744176061,
+        0.5129057626750014
+      ],
+      "significant": 982
+    },
+    {
+      "n_per_group": 749615,
+      "fraction": 0.75,
+      "rate": 0.706,
+      "ci": [
+        0.6856534979182288,
+        0.7255566786018949
+      ],
+      "significant": 1412
+    },
+    {
+      "n_per_group": 999487,
+      "fraction": 1.0,
+      "rate": 0.801,
+      "ci": [
+        0.7829327319309886,
+        0.8179132056056971
+      ],
+      "significant": 1602
+    },
+    {
+      "n_per_group": 1499230,
+      "fraction": 1.5,
+      "rate": 0.925,
+      "ci": [
+        0.9126241578681623,
+        0.9357463519427728
+      ],
+      "significant": 1850
+    },
+    {
+      "n_per_group": 1998974,
+      "fraction": 2.0,
+      "rate": 0.9745,
+      "ci": [
+        0.9666286379543997,
+        0.9805520841756913
+      ],
+      "significant": 1949
+    }
+  ],
+  "peeking": {
+    "final_only": {
+      "rate": 0.0525,
+      "ci": [
+        0.04355496702511128,
+        0.06316079029161008
+      ],
+      "significant": 105
+    },
+    "any_of_ten": {
+      "rate": 0.202,
+      "ci": [
+        0.18498302507432463,
+        0.22015953510530212
+      ],
+      "significant": 404
+    },
+    "looks": 10,
+    "n_per_group": 999480,
+    "curve": [
+      {
+        "look": 1,
+        "rate": 0.046
+      },
+      {
+        "look": 2,
+        "rate": 0.076
+      },
+      {
+        "look": 3,
+        "rate": 0.104
+      },
+      {
+        "look": 4,
+        "rate": 0.1265
+      },
+      {
+        "look": 5,
+        "rate": 0.1445
+      },
+      {
+        "look": 6,
+        "rate": 0.1575
+      },
+      {
+        "look": 7,
+        "rate": 0.168
+      },
+      {
+        "look": 8,
+        "rate": 0.1815
+      },
+      {
+        "look": 9,
+        "rate": 0.191
+      },
+      {
+        "look": 10,
+        "rate": 0.202
+      }
+    ]
+  },
+  "plan": {
+    "baseline": 0.0016462587220715766,
+    "relative_lift": 0.1,
+    "absolute_lift": 0.00016462587220715768,
+    "n_per_group": 999487,
+    "power": 0.8,
+    "allocation": "50/50",
+    "eligible_visitors": 435533,
+    "daily_eligible_visitors": 3299.492424242424,
+    "eligibility": "First view of an unavailable item, with at least 3 other same-category items confirmed available within 7 days at entry; mature outcomes",
+    "estimated_enrollment_days": 605.8428821696634,
+    "followup_days": 7
+  },
+  "provenance": "SIMULATION. No treatment assignment or causal product effect exists in Retailrocket."
+}

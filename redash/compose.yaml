@@ -1,0 +1,58 @@
+name: marketpulse-redash
+x-redash: &redash
+  image: redash/redash:26.9.0
+  environment: &env
+    REDASH_DATABASE_URL: postgresql://redash:${POSTGRES_PASSWORD:?run start.py}@postgres/redash
+    REDASH_REDIS_URL: redis://redis:6379/0
+    REDASH_SECRET_KEY: ${REDASH_SECRET_KEY:?run start.py}
+    REDASH_COOKIE_SECRET: ${REDASH_COOKIE_SECRET:?run start.py}
+    REDASH_ADDITIONAL_QUERY_RUNNERS: redash.query_runner.sqlite
+    REDASH_DISABLE_PUBLIC_URLS: "false"
+    REDASH_VERSION_CHECK: "false"
+    REDASH_HOST: http://127.0.0.1:5087
+  volumes:
+    - ./local/mart:/data/marketpulse:ro
+  depends_on:
+    postgres: {condition: service_healthy}
+    redis: {condition: service_healthy}
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: redash
+      POSTGRES_DB: redash
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - metadata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "redash"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  server:
+    <<: *redash
+    command: server
+    environment:
+      <<: *env
+      MP_DEMO_PASSWORD: ${MP_DEMO_PASSWORD:?run start.py}
+      REDASH_WEB_WORKERS: "1"
+    volumes:
+      - ./local/mart:/data/marketpulse:ro
+      - ./provision:/opt/marketpulse:ro
+    ports: ["127.0.0.1:5087:5000"]
+  worker:
+    <<: *redash
+    command: worker
+    environment:
+      <<: *env
+      QUEUES: "queries,scheduled_queries,schemas,default,periodic"
+      WORKERS_COUNT: "1"
+volumes:
+  metadata:
