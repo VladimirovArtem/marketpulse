@@ -12,3 +12,19 @@ jobs:
           cache-dependency-path: requirements.lock
       - run: python -m pip install -r requirements.lock
       - run: python -m pytest -q
+      - name: Run the complete small demo without downloads
+        run: python demo.py --no-install
+      - name: Verify committed historical reports and frontend consistency
+        run: python run.py verify
+      - name: Publish reviewable demo artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: marketpulse-demo
+          path: |
+            data/demo/*.html
+            data/demo/*.json
+            data/demo/*.md
+            data/demo/*.parquet
+            data/demo/ab/*.json
+            data/demo/ab/*.md
+            data/demo/sources/

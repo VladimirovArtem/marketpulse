@@ -1,0 +1,75 @@
+{
+  "plan": {
+    "experiment_id": "null",
+    "enrollment_start_ms": 1735689600000,
+    "enrollment_end_ms": 1736899200000,
+    "as_of_ms": 1737590400000,
+    "data_complete_through_ms": 1737590400000,
+    "followup_days": 7,
+    "treatment_share": 0.5,
+    "alpha": 0.05,
+    "srm_alpha": 0.001,
+    "minimum_effect": 0.005
+  },
+  "provenance": "SYNTHETIC Bernoulli outcomes; seed=20261105; control p=.05",
+  "groups": [
+    {
+      "variant": "control",
+      "assigned": 4000,
+      "observed_buyers": 211,
+      "mature": 4000,
+      "conversion": 0.05275
+    },
+    {
+      "variant": "treatment",
+      "assigned": 4000,
+      "observed_buyers": 199,
+      "mature": 4000,
+      "conversion": 0.04975
+    }
+  ],
+  "srm": {
+    "p_value": 1.0,
+    "alpha": 0.001,
+    "expected_treatment_share": 0.5
+  },
+  "quality": {
+    "blockers": [],
+    "warnings": [],
+    "duplicate_deliveries": 0,
+    "duplicate_assignments": 0,
+    "delivery": [
+      {
+        "variant": "control",
+        "kind": "order",
+        "source": 211,
+        "missing": 0,
+        "loss_rate": 0.0
+      },
+      {
+        "variant": "treatment",
+        "kind": "order",
+        "source": 199,
+        "missing": 0,
+        "loss_rate": 0.0
+      }
+    ]
+  },
+  "effect": {
+    "absolute_effect": -0.0029999999999999957,
+    "absolute_ci": [
+      -0.012703764034055168,
+      0.006691081266395917
+    ],
+    "relative_effect": -0.056872037914691864,
+    "relative_ci": [
+      -0.21901857342050843,
+      0.13893918932609894
+    ],
+    "p_value": 0.5770763032230497,
+    "test": "Two-sided Fisher exact",
+    "ci_method": "Newcombe hybrid Wilson; relative CI: log risk ratio when nondegenerate",
+    "alpha": 0.05
+  },
+  "decision": "inconclusive"
+}

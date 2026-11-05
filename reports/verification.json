@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "checks": [
+    "Positive synthetic effect detected",
+    "Null scenario interval contains zero",
+    "srm: inference blocked",
+    "lost_orders: inference blocked",
+    "immature: inference blocked",
+    "54 distinct sensitivity scenarios",
+    "Fixed audience and monotonic outcomes: age=1, count=1",
+    "Fixed audience and monotonic outcomes: age=1, count=3",
+    "Fixed audience and monotonic outcomes: age=1, count=5",
+    "Fixed audience and monotonic outcomes: age=3, count=1",
+    "Fixed audience and monotonic outcomes: age=3, count=3",
+    "Fixed audience and monotonic outcomes: age=3, count=5",
+    "Fixed audience and monotonic outcomes: age=7, count=1",
+    "Fixed audience and monotonic outcomes: age=7, count=3",
+    "Fixed audience and monotonic outcomes: age=7, count=5",
+    "Sensitivity rates reconcile with counts",
+    "Decomposition reconciles with overall rate difference",
+    "before: stratum counts reconcile",
+    "after: stratum counts reconcile",
+    "scarce: known rollout effect reconciles",
+    "scarce: cluster-level inference",
+    "unconstrained: known rollout effect reconciles",
+    "unconstrained: cluster-level inference",
+    "Unconstrained negative control has zero true effect",
+    "Sensitivity baseline matches original decision cohort",
+    "Experiment plan matches sensitivity baseline",
+    "Existing frontend plan matches current analysis",
+    "Review page uses current report values",
+    "All narrative report links exist"
+  ],
+  "artifacts": {
+    "sensitivity.json": "9412e7cfd36a7f1a73ff0990914b127d58b54f8edbe86e5214b900bca40e69b7",
+    "conversion_change.json": "87fa518647e8daf5424a900aff76826cc0503c156d292ff99b65f754b629593b",
+    "marketplace.json": "097ca381d7b1edabeda4b7f5ca94cd933a2e21cb7cf5261c64535066f3ef6a0f",
+    "ab/scenarios.json": "ec5ef267568ab557abd08a9138c7ee3978813420795cfd73995df8c352b66123",
+    "review.html": "2c02c9aed175df825b252942f27806feea1c8d4fa9259b34db24d70d06ab3cbf"
+  }
+}

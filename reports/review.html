@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MarketPulse — исследование и проверка решений</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#192d2a;background:#f3f2ed;line-height:1.6}
+*{box-sizing:border-box}body{margin:0}main{max-width:1040px;margin:auto;padding:48px 28px 80px}
+header{border-bottom:2px solid #294b41;padding-bottom:30px;margin-bottom:36px}
+.eyebrow{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:#45675d}
+h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(32px,5vw,52px);line-height:1.14;max-width:820px;margin:14px 0 18px}
+h2{font-size:23px;font-weight:600;line-height:1.3;margin-top:0}p{max-width:84ch}
+section{padding:28px 0;border-bottom:1px solid #c7ceca}.note{color:#576862;font-size:14px}
+a{color:#075c4b;text-underline-offset:3px}.links{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
+.table-scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;margin:20px 0}
+th,td{padding:11px 12px;text-align:left;border-bottom:1px solid #d3d9d5;vertical-align:top}
+th{font-weight:600;color:#45675d}td:last-child{font-variant-numeric:tabular-nums}.metric{font-size:28px;color:#075c4b;font-weight:600}
+.strip{display:flex;gap:36px;flex-wrap:wrap;margin:22px 0}.strip p{margin:0}.strip small{display:block;font-size:13px;color:#576862}
+footer{margin-top:28px;font-size:13px;color:#576862}@media(max-width:600px){main{padding:26px 18px}th,td{padding:10px 8px}}
+</style><main>
+<header><div class="eyebrow">MarketPulse / Product Analytics Lab</div>
+<h1>От событий до решения,<br>которое можно проверить.</h1>
+<p>Пять расширений проекта: анализ эксперимента, устойчивость вывода, расследование изменения конверсии,
+модель двустороннего рынка и воспроизводимый запуск.</p>
+<p class="note">Основное исследование на этой странице: <strong>Retailrocket 2015</strong>.
+A/B-сценарии и модель маркетплейса всегда синтетические. Реальный продуктовый эксперимент не проводился.</p></header>
+<section><h2>01 / Можно ли анализировать эксперимент?</h2>
+<p>Сначала проверяем назначения, доставки и завершённость наблюдения. Покупки считаются от всех назначенных пользователей,
+даже если показ блока потерялся. Результат основной метрики сам по себе не разрешает раскатку.</p>
+<div class="table-scroll"><table><thead><tr><th>Контрольный сценарий</th><th>Результат проверки</th><th>Причина / вывод</th></tr></thead><tbody><tr><td>Нулевой эффект</td><td>Вывод доступен</td><td>Интервал не позволяет сделать однозначный вывод</td></tr><tr><td>Заданный положительный эффект</td><td>Вывод доступен</td><td>Нижняя граница эффекта выше полезного порога</td></tr><tr><td>Потеря назначений</td><td>Вывод заблокирован</td><td>Распределение групп не соответствует плану</td></tr><tr><td>Потеря заказов</td><td>Вывод заблокирован</td><td>Часть исходных заказов отсутствует в доставках</td></tr><tr><td>Незавершённое наблюдение</td><td>Вывод заблокирован</td><td>Окно покупки или доставка данных ещё не завершены</td></tr></tbody></table></div>
+<div class="links"><a href="ab/positive.md">Пример отчёта</a><a href="ab/scenarios.json">Все расчёты JSON</a></div></section>
+<section><h2>02 / Насколько решение зависит от допущений?</h2>
+<p>Проверены 54 сочетания окна покупки, свежести наличия, числа альтернатив и правила наблюдаемости.
+Для сравнения окон выделена одна общая аудитория с полными 14 сутками.</p>
+<div class="strip"><p class="metric">435,533<small>посетителей: ≥3 замены с наличием не старше 7 дней</small></p>
+<p class="metric">0.165%<small>конверсия этой аудитории</small></p>
+<p class="metric">613<small>дней для обнаружения +10%, включая наблюдение</small></p></div>
+<p class="note">В узкой аудитории короткий тест может требовать огромного прироста для окупаемости.
+Срок и экономический порог нужно читать вместе. Различия аудиторий не являются эффектом функции.</p>
+<div class="links"><a href="sensitivity.md">Полная таблица и вывод</a><a href="sensitivity.json">Расчёты JSON</a></div></section>
+<section><h2>03 / Что объясняет изменение конверсии?</h2>
+<p>Недели 2015-08-10 → 2015-08-17: <strong>0.520% → 0.756%</strong>.
+Выбрано самое заметное изменение между соседними полными неделями. Анализ разведочный.</p>
+<table><thead><tr><th>Арифметический компонент</th><th>Вклад</th></tr></thead><tbody><tr><td>Состав аудитории</td><td>+0.0518 п.п.</td></tr><tr><td>Конверсии внутри сегментов</td><td>+0.1790 п.п.</td></tr><tr><td>Новые и исчезнувшие сегменты</td><td>+0.0045 п.п.</td></tr></tbody></table>
+<p class="note">Компоненты точно складываются в общую разницу. Декомпозиция не устанавливает причины изменения.</p>
+<div class="links"><a href="conversion_change.md">Записка для команды</a><a href="conversion_change.json">Все сегменты JSON</a></div></section>
+<section><h2>04 / Что меняется, если спрос конкурирует за продавцов?</h2>
+<p>В искусственном рынке ограничена дневная ёмкость продавца. Тестируем подбор альтернатив после занятого продавца.
+Известный эффект полной раскатки сравнивается с двумя схемами назначения в 200 повторах.</p>
+<table><thead><tr><th>При ограниченной ёмкости</th><th>Значение</th></tr></thead><tbody>
+<tr><td>Истинный эффект полной раскатки в модели</td><td>4.935 п.п.</td></tr>
+<tr><td>Смещение пользовательской оценки относительно него</td><td>+9.376 п.п.</td></tr>
+<tr><td>Смещение оценки по независимым рынкам</td><td>-0.014 п.п.</td></tr></tbody></table>
+<p class="note">Кластеры изолированы по построению. Эти числа не прогнозируют результат Авито;
+в реальном продукте независимость рынков потребуется обосновать.</p>
+<div class="links"><a href="marketplace.md">Механизм и метрики продавцов</a><a href="marketplace.json">Результаты симуляции JSON</a></div></section>
+<section><h2>05 / Как проверить самостоятельно?</h2>
+<p>Из корня репозитория: <code>python3 demo.py</code>. Демонстрация использует небольшой синтетический набор,
+работает отдельно от полного Retailrocket и создаёт такую же страницу с собственными результатами.</p>
+<p class="note">Первая установка требует интернет для трёх зависимостей. Последующие запуски в готовом окружении
+работают без загрузки данных. Проверка согласованности: <code>python run.py verify --output-dir reports</code>.</p></section>
+<footer>MarketPulse · воспроизводимая продуктовая аналитика · происхождение каждого результата указано явно.</footer>
+<script id="review-data" type="application/json">{"provenance": "Retailrocket 2015", "ab": {"null": "inconclusive", "positive": "primary_metric_supports_useful_effect", "srm": "not_analyzable", "lost_orders": "not_analyzable", "immature": "not_analyzable"}, "sensitivity": {"visitors": 435533, "buyers": 717, "conversion": 0.0016462587220715766, "ten_percent_days": 613, "scenarios": 54, "common_feasible": 9}, "change": {"before": "2015-08-10", "after": "2015-08-17", "before_rate": 0.005204507447290687, "after_rate": 0.00755768313143596, "change": 0.0023531756841452733, "components": {"composition": 0.0005176209886242063, "within_stratum": 0.0017900875699836157, "entry_exit": 4.54671255374511e-05}}, "marketplace": {"truth": 0.049350000000000005, "user_bias": 0.09376140729079313, "cluster_bias": -0.00013699999999998436, "randomizations": 200}}</script>
+</main></html>

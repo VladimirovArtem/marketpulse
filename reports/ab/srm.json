@@ -1,0 +1,62 @@
+{
+  "plan": {
+    "experiment_id": "assignment-loss",
+    "enrollment_start_ms": 1735689600000,
+    "enrollment_end_ms": 1736899200000,
+    "as_of_ms": 1737590400000,
+    "data_complete_through_ms": 1737590400000,
+    "followup_days": 7,
+    "treatment_share": 0.5,
+    "alpha": 0.05,
+    "srm_alpha": 0.001,
+    "minimum_effect": 0.005
+  },
+  "provenance": "SYNTHETIC Bernoulli outcomes; seed=20261105; control p=.05",
+  "groups": [
+    {
+      "variant": "control",
+      "assigned": 789,
+      "observed_buyers": 42,
+      "mature": 789,
+      "conversion": 0.053231939163498096
+    },
+    {
+      "variant": "treatment",
+      "assigned": 4000,
+      "observed_buyers": 199,
+      "mature": 4000,
+      "conversion": 0.04975
+    }
+  ],
+  "srm": {
+    "p_value": 0.0,
+    "alpha": 0.001,
+    "expected_treatment_share": 0.5
+  },
+  "quality": {
+    "blockers": [
+      "sample_ratio_mismatch"
+    ],
+    "warnings": [],
+    "duplicate_deliveries": 0,
+    "duplicate_assignments": 0,
+    "delivery": [
+      {
+        "variant": "control",
+        "kind": "order",
+        "source": 42,
+        "missing": 0,
+        "loss_rate": 0.0
+      },
+      {
+        "variant": "treatment",
+        "kind": "order",
+        "source": 199,
+        "missing": 0,
+        "loss_rate": 0.0
+      }
+    ]
+  },
+  "effect": null,
+  "decision": "not_analyzable"
+}

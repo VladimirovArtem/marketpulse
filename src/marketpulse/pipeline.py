@@ -55,7 +55,7 @@ def records(con, query):
     return [dict(zip(cols,row)) for row in result.fetchall()]
 
 
-def build(raw: Path, db: Path):
+def build(raw: Path, db: Path, reports: Path = ROOT/'reports'):
     db.parent.mkdir(parents=True, exist_ok=True)
     con = duckdb.connect(str(db))
     con.execute("SET TimeZone='UTC'; SET threads=4; SET memory_limit='3GB';")
@@ -90,6 +90,6 @@ def build(raw: Path, db: Path):
     quality['files'] = [{ 'name': f, 'bytes': (raw/f).stat().st_size, 'sha256': sha256(raw/f)} for f in FILES]
     quality['python'] = platform.python_version()
     quality['duckdb'] = duckdb.__version__
-    write_json(ROOT/'reports/data_quality.json',quality)
+    write_json(Path(reports)/'data_quality.json',quality)
     con.execute('CHECKPOINT')
     return con, quality

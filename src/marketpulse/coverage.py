@@ -12,7 +12,7 @@ def rate(n, d):
     return f'{100*n/d:.2f}%'.replace('.', ',') if d else '—'
 
 
-def run(con, reports=ROOT / 'reports'):
+def run(con, reports=ROOT / 'reports', provenance='Retailrocket 2015'):
     reports = Path(reports)
     reports.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=reports) as tmp:
@@ -32,8 +32,8 @@ def run(con, reports=ROOT / 'reports'):
             con.execute("""COPY (SELECT * FROM alternative_weekly_coverage
                 ORDER BY week, category_id NULLS LAST, max_age_days)
                 TO ? (FORMAT PARQUET)""", [str(tmp/'alternative_weekly.parquet')])
-            lines = ['# Охват доступными альтернативами', '',
-                     'Первый наблюдаемый вход посетителя в Retailrocket начинается с просмотра недоступного товара. '
+            lines = ['# Охват доступными альтернативами', '', f'**Источник:** {provenance}.', '',
+                     'Первый наблюдаемый вход посетителя в наборе начинается с просмотра недоступного товара. '
                      'Для каждого входа проверяем, сколько других товаров той же категории имели последний известный статус «доступен» в эту миллисекунду UTC.',
                      '', '| Давность статуса замены | Посетители | ≥1 товар | Доля | ≥3 товара | Доля |',
                      '|---|---:|---:|---:|---:|---:|']
@@ -78,8 +78,9 @@ def run(con, reports=ROOT / 'reports'):
                       'WHERE max_age_days = 7 ORDER BY entries DESC LIMIT 20;', '```', '',
                       'После сборки базы выполнить `python run.py coverage`. В DuckDB доступны '
                       '`alternative_entry_coverage` (посетитель × политика) и `alternative_weekly_coverage` '
-                      '(неделя × категория × политика). Исходные свойства происходят из '
-                      '[Retailrocket](https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset).']
+                      '(неделя × категория × политика). ' +
+                      ('Исходные свойства происходят из [Retailrocket](https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset).'
+                       if provenance=='Retailrocket 2015' else 'Свойства этого прогона синтетические; происхождение указано в начале отчёта.')]
             (tmp/'alternative_coverage.md').write_text('\n'.join(lines)+'\n', encoding='utf-8')
             con.execute('COMMIT')
         except Exception:

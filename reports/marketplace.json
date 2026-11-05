@@ -1,0 +1,123 @@
+{
+  "provenance": "SYNTHETIC mechanism simulation; not Avito or Retailrocket data",
+  "config": {
+    "markets": 40,
+    "days": 5,
+    "buyers_per_day": 100,
+    "sellers_per_market": 25,
+    "max_attempts": 3,
+    "seed": 20261105
+  },
+  "randomizations": 200,
+  "scenarios": {
+    "scarce": {
+      "capacity_per_seller_per_day": 1,
+      "truth": 0.049350000000000005,
+      "all_control": {
+        "buyers": 20000,
+        "qualified_contacts": 3620,
+        "buyer_success_rate": 0.181,
+        "contact_requests": 14194,
+        "requests_per_buyer": 0.7097,
+        "seller_days_without_qualified_contact": 0.276,
+        "contact_share_top_10pct_sellers": 0.5433281668310553,
+        "contacted_seller_day_share": 0.724,
+        "mean_minutes_to_first_contact_when_contacted": 197.31049723756905
+      },
+      "all_treatment": {
+        "buyers": 20000,
+        "qualified_contacts": 4607,
+        "buyer_success_rate": 0.23035,
+        "contact_requests": 32020,
+        "requests_per_buyer": 1.601,
+        "seller_days_without_qualified_contact": 0.0786,
+        "contact_share_top_10pct_sellers": 0.49066208619612744,
+        "contacted_seller_day_share": 0.9214,
+        "mean_minutes_to_first_contact_when_contacted": 170.05448230952896
+      },
+      "methods": {
+        "user": {
+          "mean_estimate": 0.14311140729079314,
+          "bias": 0.09376140729079313,
+          "mc_se_mean": 0.0003464718262447879,
+          "rmse": 0.09388871071486651,
+          "coverage": 0.0,
+          "coverage_ci": [
+            0.0,
+            0.018845326377266575
+          ],
+          "mean_ci_width": 0.02236037752771325,
+          "experimental_unit": "buyer"
+        },
+        "market_cluster": {
+          "mean_estimate": 0.04921300000000002,
+          "bias": -0.00013699999999998436,
+          "mc_se_mean": 0.0002573427314050955,
+          "rmse": 0.0036328501207729424,
+          "coverage": 0.97,
+          "coverage_ci": [
+            0.9361057075454807,
+            0.9861796856598887
+          ],
+          "mean_ci_width": 0.016798760864080275,
+          "experimental_unit": "independent local market"
+        }
+      }
+    },
+    "unconstrained": {
+      "capacity_per_seller_per_day": 100,
+      "truth": 0.0,
+      "all_control": {
+        "buyers": 20000,
+        "qualified_contacts": 14194,
+        "buyer_success_rate": 0.7097,
+        "contact_requests": 14194,
+        "requests_per_buyer": 0.7097,
+        "seller_days_without_qualified_contact": 0.276,
+        "contact_share_top_10pct_sellers": 0.5433281668310553,
+        "contacted_seller_day_share": 0.724,
+        "mean_minutes_to_first_contact_when_contacted": 197.31049723756905
+      },
+      "all_treatment": {
+        "buyers": 20000,
+        "qualified_contacts": 14194,
+        "buyer_success_rate": 0.7097,
+        "contact_requests": 14194,
+        "requests_per_buyer": 0.7097,
+        "seller_days_without_qualified_contact": 0.276,
+        "contact_share_top_10pct_sellers": 0.5433281668310553,
+        "contacted_seller_day_share": 0.724,
+        "mean_minutes_to_first_contact_when_contacted": 197.31049723756905
+      },
+      "methods": {
+        "user": {
+          "mean_estimate": 0.00014759772080283006,
+          "bias": 0.00014759772080283006,
+          "mc_se_mean": 0.00043165054113587363,
+          "rmse": 0.0060909687924091205,
+          "coverage": 0.945,
+          "coverage_ci": [
+            0.9042130012276914,
+            0.9690146582965411
+          ],
+          "mean_ci_width": 0.025162446997103318,
+          "experimental_unit": "buyer"
+        },
+        "market_cluster": {
+          "mean_estimate": 0.00032399999999999096,
+          "bias": 0.00032399999999999096,
+          "mc_se_mean": 0.0015397144941897783,
+          "rmse": 0.021722762255293387,
+          "coverage": 0.955,
+          "coverage_ci": [
+            0.9167032959981803,
+            0.976147456998507
+          ],
+          "mean_ci_width": 0.0895527353661253,
+          "experimental_unit": "independent local market"
+        }
+      }
+    }
+  },
+  "estimand": "All-treatment minus all-control buyer success in this fixed synthetic population"
+}

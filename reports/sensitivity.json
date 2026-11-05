@@ -1,0 +1,1081 @@
+{
+  "provenance": "Retailrocket 2015",
+  "observation_start_ms": 1430622011289,
+  "observation_end_ms": 1442545187788,
+  "grid": [
+    {
+      "window_days": 1,
+      "min_alternatives": 1,
+      "age_days": 1,
+      "population": "common_14d",
+      "visitors": 57722,
+      "buyers": 78,
+      "calendar_days": 125,
+      "daily_eligible": 461.776,
+      "conversion": 0.0013513045286026124,
+      "ci95": [
+        0.0010829844229451582,
+        0.001685991390681025
+      ],
+      "ten_percent_total_days": 5277,
+      "break_even_total_days": 49,
+      "relative_break_even": 1.3171759747102214,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 1,
+      "min_alternatives": 3,
+      "age_days": 1,
+      "population": "common_14d",
+      "visitors": 56054,
+      "buyers": 77,
+      "calendar_days": 125,
+      "daily_eligible": 448.432,
+      "conversion": 0.0013736753844507082,
+      "ci95": [
+        0.0010993455470546644,
+        0.0017163436538333555
+      ],
+      "ten_percent_total_days": 5345,
+      "break_even_total_days": 49,
+      "relative_break_even": 1.3342821561999645,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 1,
+      "min_alternatives": 5,
+      "age_days": 1,
+      "population": "common_14d",
+      "visitors": 54663,
+      "buyers": 75,
+      "calendar_days": 125,
+      "daily_eligible": 437.304,
+      "conversion": 0.0013720432468031392,
+      "ci95": [
+        0.0010948170488967654,
+        0.0017193469802538753
+      ],
+      "ten_percent_total_days": 5488,
+      "break_even_total_days": 48,
+      "relative_break_even": 1.3698630136986303,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 1,
+      "min_alternatives": 1,
+      "age_days": 3,
+      "population": "common_14d",
+      "visitors": 184794,
+      "buyers": 219,
+      "calendar_days": 125,
+      "daily_eligible": 1478.352,
+      "conversion": 0.001185103412448456,
+      "ci95": [
+        0.0010382672070959377,
+        0.0013526777050996495
+      ],
+      "ten_percent_total_days": 1881,
+      "break_even_total_days": 102,
+      "relative_break_even": 0.46913116907487334,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 1,
+      "min_alternatives": 3,
+      "age_days": 3,
+      "population": "common_14d",
+      "visitors": 178815,
+      "buyers": 215,
+      "calendar_days": 125,
+      "daily_eligible": 1430.52,
+      "conversion": 0.0012023599809859351,
+      "ci95": [
+        0.0010520991224228554,
+        0.0013740515856422192
+      ],
+      "ten_percent_total_days": 1916,
+      "break_even_total_days": 100,
+      "relative_break_even": 0.47785919082510353,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 1,
+      "min_alternatives": 5,
+      "age_days": 3,
+      "population": "common_14d",
+      "visitors": 174113,
+      "buyers": 211,
+      "calendar_days": 125,
+      "daily_eligible": 1392.904,
+      "conversion": 0.0012118566677962012,
+      "ci95": [
+        0.00105907680273902,
+        0.0013866455940884411
+      ],
+      "ten_percent_total_days": 1952,
+      "break_even_total_days": 99,
+      "relative_break_even": 0.48691813283126667,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 1,
+      "min_alternatives": 1,
+      "age_days": 7,
+      "population": "common_14d",
+      "visitors": 419337,
+      "buyers": 622,
+      "calendar_days": 125,
+      "daily_eligible": 3354.696,
+      "conversion": 0.0014832938662698498,
+      "ci95": [
+        0.0013712899596074178,
+        0.001604431304459422
+      ],
+      "ten_percent_total_days": 663,
+      "break_even_total_days": 251,
+      "relative_break_even": 0.16517640840417566,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 1,
+      "min_alternatives": 3,
+      "age_days": 7,
+      "population": "common_14d",
+      "visitors": 405907,
+      "buyers": 611,
+      "calendar_days": 125,
+      "daily_eligible": 3247.256,
+      "conversion": 0.001505270911809848,
+      "ci95": [
+        0.0013906303031270288,
+        0.0016293468288339924
+      ],
+      "ten_percent_total_days": 675,
+      "break_even_total_days": 247,
+      "relative_break_even": 0.16815012443109206,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 1,
+      "min_alternatives": 5,
+      "age_days": 7,
+      "population": "common_14d",
+      "visitors": 395038,
+      "buyers": 601,
+      "calendar_days": 125,
+      "daily_eligible": 3160.304,
+      "conversion": 0.0015213726274434358,
+      "ci95": [
+        0.0014045848411502987,
+        0.0016478550076711113
+      ],
+      "ten_percent_total_days": 686,
+      "break_even_total_days": 244,
+      "relative_break_even": 0.17094796343992888,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 1,
+      "age_days": 1,
+      "population": "common_14d",
+      "visitors": 57722,
+      "buyers": 83,
+      "calendar_days": 125,
+      "daily_eligible": 461.776,
+      "conversion": 0.0014379266137694467,
+      "ci95": [
+        0.0011602147041821515,
+        0.001781993750966176
+      ],
+      "ten_percent_total_days": 4965,
+      "break_even_total_days": 57,
+      "relative_break_even": 1.237828024426473,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 3,
+      "age_days": 1,
+      "population": "common_14d",
+      "visitors": 56054,
+      "buyers": 82,
+      "calendar_days": 125,
+      "daily_eligible": 448.432,
+      "conversion": 0.0014628750847397152,
+      "ci95": [
+        0.0011788142565303686,
+        0.0018152621198136633
+      ],
+      "ten_percent_total_days": 5025,
+      "break_even_total_days": 57,
+      "relative_break_even": 1.252923488138991,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 5,
+      "age_days": 1,
+      "population": "common_14d",
+      "visitors": 54663,
+      "buyers": 80,
+      "calendar_days": 125,
+      "daily_eligible": 437.304,
+      "conversion": 0.0014635127965900152,
+      "ci95": [
+        0.0011761814739569797,
+        0.0018209087995703878
+      ],
+      "ten_percent_total_days": 5150,
+      "break_even_total_days": 56,
+      "relative_break_even": 1.2842465753424657,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 1,
+      "age_days": 3,
+      "population": "common_14d",
+      "visitors": 184794,
+      "buyers": 242,
+      "calendar_days": 125,
+      "daily_eligible": 1478.352,
+      "conversion": 0.0013095663279110794,
+      "ci95": [
+        0.0011547231070623883,
+        0.0014851424615481734
+      ],
+      "ten_percent_total_days": 1708,
+      "break_even_total_days": 116,
+      "relative_break_even": 0.42454432242726137,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 3,
+      "age_days": 3,
+      "population": "common_14d",
+      "visitors": 178815,
+      "buyers": 238,
+      "calendar_days": 125,
+      "daily_eligible": 1430.52,
+      "conversion": 0.0013309845370914073,
+      "ci95": [
+        0.0011723765849418507,
+        0.0015110177090044861
+      ],
+      "ten_percent_total_days": 1736,
+      "break_even_total_days": 115,
+      "relative_break_even": 0.4316795211235179,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 5,
+      "age_days": 3,
+      "population": "common_14d",
+      "visitors": 174113,
+      "buyers": 234,
+      "calendar_days": 125,
+      "daily_eligible": 1392.904,
+      "conversion": 0.0013439547879825172,
+      "ci95": [
+        0.0011825260276274742,
+        0.0015273867807339527
+      ],
+      "ten_percent_total_days": 1766,
+      "break_even_total_days": 113,
+      "relative_break_even": 0.4390586582367404,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 1,
+      "age_days": 7,
+      "population": "common_14d",
+      "visitors": 419337,
+      "buyers": 694,
+      "calendar_days": 125,
+      "daily_eligible": 3354.696,
+      "conversion": 0.0016549934777994788,
+      "ci95": [
+        0.001536446278702212,
+        0.0017826710626440234
+      ],
+      "ten_percent_total_days": 600,
+      "break_even_total_days": 284,
+      "relative_break_even": 0.14803995104812284,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 3,
+      "age_days": 7,
+      "population": "common_14d",
+      "visitors": 405907,
+      "buyers": 683,
+      "calendar_days": 125,
+      "daily_eligible": 3247.256,
+      "conversion": 0.0016826514447890774,
+      "ci95": [
+        0.0015611940422100602,
+        0.001813540798321819
+      ],
+      "ten_percent_total_days": 610,
+      "break_even_total_days": 280,
+      "relative_break_even": 0.1504241962333781,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 5,
+      "age_days": 7,
+      "population": "common_14d",
+      "visitors": 395038,
+      "buyers": 671,
+      "calendar_days": 125,
+      "daily_eligible": 3160.304,
+      "conversion": 0.0016985707704068975,
+      "ci95": [
+        0.0015749148443205195,
+        0.0018319178442137785
+      ],
+      "ten_percent_total_days": 621,
+      "break_even_total_days": 276,
+      "relative_break_even": 0.15311434579343855,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 1,
+      "age_days": 1,
+      "population": "common_14d",
+      "visitors": 57722,
+      "buyers": 86,
+      "calendar_days": 125,
+      "daily_eligible": 461.776,
+      "conversion": 0.0014898998648695471,
+      "ci95": [
+        0.0012066872576383114,
+        0.0018394607824233026
+      ],
+      "ten_percent_total_days": 4798,
+      "break_even_total_days": 65,
+      "relative_break_even": 1.194647977062759,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 3,
+      "age_days": 1,
+      "population": "common_14d",
+      "visitors": 56054,
+      "buyers": 85,
+      "calendar_days": 125,
+      "daily_eligible": 448.432,
+      "conversion": 0.0015163949049131196,
+      "ci95": [
+        0.0012266364034964829,
+        0.0018744722781211575
+      ],
+      "ten_percent_total_days": 4855,
+      "break_even_total_days": 65,
+      "relative_break_even": 1.20870265914585,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 5,
+      "age_days": 1,
+      "population": "common_14d",
+      "visitors": 54663,
+      "buyers": 83,
+      "calendar_days": 125,
+      "daily_eligible": 437.304,
+      "conversion": 0.0015183945264621408,
+      "ci95": [
+        0.0012251500746857217,
+        0.0018816959454676814
+      ],
+      "ten_percent_total_days": 4971,
+      "break_even_total_days": 64,
+      "relative_break_even": 1.237828024426473,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 1,
+      "age_days": 3,
+      "population": "common_14d",
+      "visitors": 184794,
+      "buyers": 255,
+      "calendar_days": 125,
+      "daily_eligible": 1478.352,
+      "conversion": 0.0013799149323029968,
+      "ci95": [
+        0.0012207139045553805,
+        0.0015598459481158185
+      ],
+      "ten_percent_total_days": 1628,
+      "break_even_total_days": 128,
+      "relative_break_even": 0.40290088638195004,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 3,
+      "age_days": 3,
+      "population": "common_14d",
+      "visitors": 178815,
+      "buyers": 251,
+      "calendar_days": 125,
+      "daily_eligible": 1430.52,
+      "conversion": 0.001403685373151022,
+      "ci95": [
+        0.0012405374637134735,
+        0.0015882553787744467
+      ],
+      "ten_percent_total_days": 1654,
+      "break_even_total_days": 127,
+      "relative_break_even": 0.40932161763903285,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 5,
+      "age_days": 3,
+      "population": "common_14d",
+      "visitors": 174113,
+      "buyers": 247,
+      "calendar_days": 125,
+      "daily_eligible": 1392.904,
+      "conversion": 0.0014186189428704347,
+      "ci95": [
+        0.0012524892184152224,
+        0.001606748605161054
+      ],
+      "ten_percent_total_days": 1680,
+      "break_even_total_days": 125,
+      "relative_break_even": 0.4159503078032278,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 1,
+      "age_days": 7,
+      "population": "common_14d",
+      "visitors": 419337,
+      "buyers": 731,
+      "calendar_days": 125,
+      "daily_eligible": 3354.696,
+      "conversion": 0.0017432280003910935,
+      "ci95": [
+        0.0016214507940952433,
+        0.0018741339758529035
+      ],
+      "ten_percent_total_days": 577,
+      "break_even_total_days": 305,
+      "relative_break_even": 0.1405468208309128,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 3,
+      "age_days": 7,
+      "population": "common_14d",
+      "visitors": 405907,
+      "buyers": 720,
+      "calendar_days": 125,
+      "daily_eligible": 3247.256,
+      "conversion": 0.0017738053297922923,
+      "ci95": [
+        0.0016489851442062786,
+        0.0019080557410078465
+      ],
+      "ten_percent_total_days": 586,
+      "break_even_total_days": 301,
+      "relative_break_even": 0.14269406392694065,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 5,
+      "age_days": 7,
+      "population": "common_14d",
+      "visitors": 395038,
+      "buyers": 708,
+      "calendar_days": 125,
+      "daily_eligible": 3160.304,
+      "conversion": 0.0017922326459732987,
+      "ci95": [
+        0.0016650915809227587,
+        0.0019290630371740659
+      ],
+      "ten_percent_total_days": 595,
+      "break_even_total_days": 296,
+      "relative_break_even": 0.14511260738332946,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 1,
+      "min_alternatives": 1,
+      "age_days": 1,
+      "population": "window_mature",
+      "visitors": 65529,
+      "buyers": 84,
+      "calendar_days": 138,
+      "daily_eligible": 474.8478260869565,
+      "conversion": 0.001281875200293,
+      "ci95": [
+        0.0010356092924317098,
+        0.001586609659094683
+      ],
+      "ten_percent_total_days": 5410,
+      "break_even_total_days": 49,
+      "relative_break_even": 1.3502935420743638,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 1,
+      "min_alternatives": 3,
+      "age_days": 1,
+      "population": "window_mature",
+      "visitors": 63626,
+      "buyers": 83,
+      "calendar_days": 138,
+      "daily_eligible": 461.05797101449275,
+      "conversion": 0.0013044981611290982,
+      "ci95": [
+        0.0010525436384563702,
+        0.001616667142629897
+      ],
+      "ten_percent_total_days": 5475,
+      "break_even_total_days": 48,
+      "relative_break_even": 1.3665621389668263,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 1,
+      "min_alternatives": 5,
+      "age_days": 1,
+      "population": "window_mature",
+      "visitors": 61947,
+      "buyers": 81,
+      "calendar_days": 138,
+      "daily_eligible": 448.89130434782606,
+      "conversion": 0.0013075693738195554,
+      "ci95": [
+        0.0010522578469571915,
+        0.0016247269189548345
+      ],
+      "ten_percent_total_days": 5610,
+      "break_even_total_days": 48,
+      "relative_break_even": 1.4003044140030443,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 1,
+      "min_alternatives": 1,
+      "age_days": 3,
+      "population": "window_mature",
+      "visitors": 211138,
+      "buyers": 238,
+      "calendar_days": 138,
+      "daily_eligible": 1529.9855072463768,
+      "conversion": 0.0011272248482035445,
+      "ci95": [
+        0.0009928867959639058,
+        0.0012797156191016
+      ],
+      "ten_percent_total_days": 1911,
+      "break_even_total_days": 101,
+      "relative_break_even": 0.4765741913203638,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 1,
+      "min_alternatives": 3,
+      "age_days": 3,
+      "population": "window_mature",
+      "visitors": 204350,
+      "buyers": 234,
+      "calendar_days": 138,
+      "daily_eligible": 1480.7971014492753,
+      "conversion": 0.00114509420112552,
+      "ci95": [
+        0.0010075402476857577,
+        0.0013014031783460688
+      ],
+      "ten_percent_total_days": 1943,
+      "break_even_total_days": 99,
+      "relative_break_even": 0.48472075869336134,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 1,
+      "min_alternatives": 5,
+      "age_days": 3,
+      "population": "window_mature",
+      "visitors": 198602,
+      "buyers": 230,
+      "calendar_days": 138,
+      "daily_eligible": 1439.144927536232,
+      "conversion": 0.001158095084641645,
+      "ci95": [
+        0.0010178532062319209,
+        0.001317634287054463
+      ],
+      "ten_percent_total_days": 1977,
+      "break_even_total_days": 98,
+      "relative_break_even": 0.4931506849315068,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 1,
+      "min_alternatives": 1,
+      "age_days": 7,
+      "population": "window_mature",
+      "visitors": 475326,
+      "buyers": 680,
+      "calendar_days": 138,
+      "daily_eligible": 3444.391304347826,
+      "conversion": 0.0014305971059862073,
+      "ci95": [
+        0.0013271028541789799,
+        0.001542149904358058
+      ],
+      "ten_percent_total_days": 669,
+      "break_even_total_days": 249,
+      "relative_break_even": 0.16680096696212734,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 1,
+      "min_alternatives": 3,
+      "age_days": 7,
+      "population": "window_mature",
+      "visitors": 460183,
+      "buyers": 669,
+      "calendar_days": 138,
+      "daily_eligible": 3334.659420289855,
+      "conversion": 0.0014537694786639229,
+      "ci95": [
+        0.0013477713839875967,
+        0.0015680909091778795
+      ],
+      "ten_percent_total_days": 680,
+      "break_even_total_days": 246,
+      "relative_break_even": 0.16954358375821613,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 1,
+      "min_alternatives": 5,
+      "age_days": 7,
+      "population": "window_mature",
+      "visitors": 447422,
+      "buyers": 659,
+      "calendar_days": 138,
+      "daily_eligible": 3242.1884057971015,
+      "conversion": 0.0014728824241990782,
+      "ci95": [
+        0.0013647108379567117,
+        0.0015896144073417346
+      ],
+      "ten_percent_total_days": 691,
+      "break_even_total_days": 242,
+      "relative_break_even": 0.17211632402768828,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 1,
+      "age_days": 1,
+      "population": "window_mature",
+      "visitors": 61174,
+      "buyers": 86,
+      "calendar_days": 132,
+      "daily_eligible": 463.43939393939394,
+      "conversion": 0.0014058260045117206,
+      "ci95": [
+        0.0011385867053903672,
+        0.0017356804251205133
+      ],
+      "ten_percent_total_days": 5060,
+      "break_even_total_days": 57,
+      "relative_break_even": 1.2615482637782736,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 3,
+      "age_days": 1,
+      "population": "window_mature",
+      "visitors": 59405,
+      "buyers": 85,
+      "calendar_days": 132,
+      "daily_eligible": 450.0378787878788,
+      "conversion": 0.001430855988553152,
+      "ci95": [
+        0.0011574341170783782,
+        0.0017687542170468135
+      ],
+      "ten_percent_total_days": 5119,
+      "break_even_total_days": 56,
+      "relative_break_even": 1.2763900080580175,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 5,
+      "age_days": 1,
+      "population": "window_mature",
+      "visitors": 57905,
+      "buyers": 83,
+      "calendar_days": 132,
+      "daily_eligible": 438.67424242424244,
+      "conversion": 0.0014333822640531905,
+      "ci95": [
+        0.0011565475671147145,
+        0.0017763630997558932
+      ],
+      "ten_percent_total_days": 5242,
+      "break_even_total_days": 56,
+      "relative_break_even": 1.3071463937943555,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 1,
+      "age_days": 3,
+      "population": "window_mature",
+      "visitors": 197376,
+      "buyers": 250,
+      "calendar_days": 132,
+      "daily_eligible": 1495.2727272727273,
+      "conversion": 0.001266618028534371,
+      "ci95": [
+        0.001119116850906458,
+        0.0014335321688558286
+      ],
+      "ten_percent_total_days": 1746,
+      "break_even_total_days": 114,
+      "relative_break_even": 0.4339726027397261,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 3,
+      "age_days": 3,
+      "population": "window_mature",
+      "visitors": 191002,
+      "buyers": 246,
+      "calendar_days": 132,
+      "daily_eligible": 1446.9848484848485,
+      "conversion": 0.0012879446288520538,
+      "ci95": [
+        0.001136822368577311,
+        0.0014591268182835185
+      ],
+      "ten_percent_total_days": 1774,
+      "break_even_total_days": 113,
+      "relative_break_even": 0.4410290678249249,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 5,
+      "age_days": 3,
+      "population": "window_mature",
+      "visitors": 185912,
+      "buyers": 242,
+      "calendar_days": 132,
+      "daily_eligible": 1408.4242424242425,
+      "conversion": 0.0013016911226816988,
+      "ci95": [
+        0.0011477785652681777,
+        0.0014762122415009605
+      ],
+      "ten_percent_total_days": 1803,
+      "break_even_total_days": 112,
+      "relative_break_even": 0.448318804483188,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 1,
+      "age_days": 7,
+      "population": "window_mature",
+      "visitors": 449941,
+      "buyers": 728,
+      "calendar_days": 132,
+      "daily_eligible": 3408.6439393939395,
+      "conversion": 0.0016179899142331994,
+      "ci95": [
+        0.0015047309114331418,
+        0.0017397589111139175
+      ],
+      "ten_percent_total_days": 604,
+      "break_even_total_days": 282,
+      "relative_break_even": 0.14902905313864218,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 3,
+      "age_days": 7,
+      "population": "window_mature",
+      "visitors": 435533,
+      "buyers": 717,
+      "calendar_days": 132,
+      "daily_eligible": 3299.492424242424,
+      "conversion": 0.0016462587220715766,
+      "ci95": [
+        0.0015301739038464741,
+        0.0017711345549389576
+      ],
+      "ten_percent_total_days": 613,
+      "break_even_total_days": 279,
+      "relative_break_even": 0.1513154123918152,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 7,
+      "min_alternatives": 5,
+      "age_days": 7,
+      "population": "window_mature",
+      "visitors": 423842,
+      "buyers": 705,
+      "calendar_days": 132,
+      "daily_eligible": 3210.9242424242425,
+      "conversion": 0.0016633556844295751,
+      "ci95": [
+        0.0015451087615702128,
+        0.0017906357958246196
+      ],
+      "ten_percent_total_days": 624,
+      "break_even_total_days": 274,
+      "relative_break_even": 0.15389099387933547,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 1,
+      "age_days": 1,
+      "population": "window_mature",
+      "visitors": 57722,
+      "buyers": 86,
+      "calendar_days": 125,
+      "daily_eligible": 461.776,
+      "conversion": 0.0014898998648695471,
+      "ci95": [
+        0.0012066872576383114,
+        0.0018394607824233026
+      ],
+      "ten_percent_total_days": 4798,
+      "break_even_total_days": 65,
+      "relative_break_even": 1.194647977062759,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 3,
+      "age_days": 1,
+      "population": "window_mature",
+      "visitors": 56054,
+      "buyers": 85,
+      "calendar_days": 125,
+      "daily_eligible": 448.432,
+      "conversion": 0.0015163949049131196,
+      "ci95": [
+        0.0012266364034964829,
+        0.0018744722781211575
+      ],
+      "ten_percent_total_days": 4855,
+      "break_even_total_days": 65,
+      "relative_break_even": 1.20870265914585,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 5,
+      "age_days": 1,
+      "population": "window_mature",
+      "visitors": 54663,
+      "buyers": 83,
+      "calendar_days": 125,
+      "daily_eligible": 437.304,
+      "conversion": 0.0015183945264621408,
+      "ci95": [
+        0.0012251500746857217,
+        0.0018816959454676814
+      ],
+      "ten_percent_total_days": 4971,
+      "break_even_total_days": 64,
+      "relative_break_even": 1.237828024426473,
+      "fits_deadline": true
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 1,
+      "age_days": 3,
+      "population": "window_mature",
+      "visitors": 184794,
+      "buyers": 255,
+      "calendar_days": 125,
+      "daily_eligible": 1478.352,
+      "conversion": 0.0013799149323029968,
+      "ci95": [
+        0.0012207139045553805,
+        0.0015598459481158185
+      ],
+      "ten_percent_total_days": 1628,
+      "break_even_total_days": 128,
+      "relative_break_even": 0.40290088638195004,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 3,
+      "age_days": 3,
+      "population": "window_mature",
+      "visitors": 178815,
+      "buyers": 251,
+      "calendar_days": 125,
+      "daily_eligible": 1430.52,
+      "conversion": 0.001403685373151022,
+      "ci95": [
+        0.0012405374637134735,
+        0.0015882553787744467
+      ],
+      "ten_percent_total_days": 1654,
+      "break_even_total_days": 127,
+      "relative_break_even": 0.40932161763903285,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 5,
+      "age_days": 3,
+      "population": "window_mature",
+      "visitors": 174113,
+      "buyers": 247,
+      "calendar_days": 125,
+      "daily_eligible": 1392.904,
+      "conversion": 0.0014186189428704347,
+      "ci95": [
+        0.0012524892184152224,
+        0.001606748605161054
+      ],
+      "ten_percent_total_days": 1680,
+      "break_even_total_days": 125,
+      "relative_break_even": 0.4159503078032278,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 1,
+      "age_days": 7,
+      "population": "window_mature",
+      "visitors": 419337,
+      "buyers": 731,
+      "calendar_days": 125,
+      "daily_eligible": 3354.696,
+      "conversion": 0.0017432280003910935,
+      "ci95": [
+        0.0016214507940952433,
+        0.0018741339758529035
+      ],
+      "ten_percent_total_days": 577,
+      "break_even_total_days": 305,
+      "relative_break_even": 0.1405468208309128,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 3,
+      "age_days": 7,
+      "population": "window_mature",
+      "visitors": 405907,
+      "buyers": 720,
+      "calendar_days": 125,
+      "daily_eligible": 3247.256,
+      "conversion": 0.0017738053297922923,
+      "ci95": [
+        0.0016489851442062786,
+        0.0019080557410078465
+      ],
+      "ten_percent_total_days": 586,
+      "break_even_total_days": 301,
+      "relative_break_even": 0.14269406392694065,
+      "fits_deadline": false
+    },
+    {
+      "window_days": 14,
+      "min_alternatives": 5,
+      "age_days": 7,
+      "population": "window_mature",
+      "visitors": 395038,
+      "buyers": 708,
+      "calendar_days": 125,
+      "daily_eligible": 3160.304,
+      "conversion": 0.0017922326459732987,
+      "ci95": [
+        0.0016650915809227587,
+        0.0019290630371740659
+      ],
+      "ten_percent_total_days": 595,
+      "break_even_total_days": 296,
+      "relative_break_even": 0.14511260738332946,
+      "fits_deadline": false
+    }
+  ],
+  "availability_profile": [
+    {
+      "available": 0,
+      "visitors": 546386,
+      "buyers": 891
+    },
+    {
+      "available": 1,
+      "visitors": 475260,
+      "buyers": 7321
+    },
+    {
+      "available": null,
+      "visitors": 321383,
+      "buyers": 1137
+    }
+  ],
+  "unknown_reassignment_bounds": {
+    "lower": 0.005498993568759053,
+    "upper": 0.016725981999010864,
+    "known_difference": 0.013773484524551422,
+    "method": "Extreme allocation of unknown buyers/nonbuyers; association, not causal"
+  },
+  "baseline": {
+    "window_days": 7,
+    "min_alternatives": 3,
+    "age_days": 7,
+    "population": "window_mature",
+    "visitors": 435533,
+    "buyers": 717,
+    "calendar_days": 132,
+    "daily_eligible": 3299.492424242424,
+    "conversion": 0.0016462587220715766,
+    "ci95": [
+      0.0015301739038464741,
+      0.0017711345549389576
+    ],
+    "ten_percent_total_days": 613,
+    "break_even_total_days": 279,
+    "relative_break_even": 0.1513154123918152,
+    "fits_deadline": false
+  },
+  "assumptions": {
+    "cost": 360000,
+    "buyer_margin": 1200,
+    "horizon_days": 365,
+    "test_days": 90
+  }
+}
