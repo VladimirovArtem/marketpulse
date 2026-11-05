@@ -56,7 +56,7 @@ def configure():
     lookup = save_query(source['id'],'MarketPulse · выбор категории','categories.sql',[])
     categories = execute(lookup,{})
     parameters = [dict(name='category',title='Категория',type='query',value='ALL',queryId=lookup),
-                  dict(name='freshness',title='Давность наличия, суток (0 = без ограничения)',
+                  dict(name='freshness',title='Наличие не старше, суток',
                        type='enum',value='7',enumOptions='0\n1\n7\n30')]
     qid = save_query(source['id'],'MarketPulse · охват по неделям','coverage.sql',parameters)
     dash = models.Dashboard.query.filter_by(org_id=org_id,name=TITLE,is_archived=False).one_or_none()
@@ -66,22 +66,22 @@ def configure():
                  yAxis=[dict(type='linear',rangeMin=0,rangeMax=100,title={'text':'Доля посетителей, %'})],
                  legend={'enabled':True},seriesOptions={})
     table_columns = ['Неделя','Входы','С одной и более','С тремя и более','Одна и более, %','Три и более, %']
-    columns = [dict(name=col,title=col,visible=True,order=i,
+    columns = [dict(name=col,title=col,visible=i in (0,1,3,5),order=i,
                     displayAs='datetime' if i==0 else 'number',dateTimeFormat='YYYY-MM-DD',
                     numberFormat='0,0' if i<4 else '0.00') for i,col in enumerate(table_columns)]
     sid = save_query(source['id'],'MarketPulse · выбранная аудитория','summary.sql',parameters)
     totals = [dict(name=c,title=c,visible=True,order=i,displayAs='number',numberFormat='0.00' if i==3 else '0,0')
               for i,c in enumerate(['Входы','С одной и более','С тремя и более','Охват, %'])]
     layout = []
-    widgets = [(sid,'TABLE','Охват за весь период',{'columns':totals},0,4),
-               (qid,'CHART','Доля посетителей по неделям',chart,4,8),
-               (qid,'TABLE','Количество входов и замен',{'itemsPerPage':20,'columns':columns},12,8)]
-    for widget_query,kind,name,options,row,height in widgets:
+    widgets = [(sid,'TABLE','Охват за весь период',{'columns':totals},0,4,0,12),
+               (qid,'CHART','Доля посетителей по неделям',chart,4,9,0,6),
+               (qid,'TABLE','Количество входов и замен',{'itemsPerPage':20,'columns':columns},4,9,6,6)]
+    for widget_query,kind,name,options,row,height,col,width in widgets:
         existing = next((v for v in call(f'queries/{widget_query}')['visualizations'] if v['type']==kind),None)
         data = dict(type=kind,name=name,options=options,description='Первый просмотр недоступного товара. Числитель и знаменатель суммируются внутри выбранного среза.')
         vis = call(f"visualizations/{existing['id']}",data) if existing else call('visualizations',dict(**data,query_id=widget_query))
         mappings = {p['name']:dict(name=p['name'],type='dashboard-level',mapTo=p['name']) for p in parameters}
-        widget_options = dict(position=dict(col=0,row=row,sizeX=6,sizeY=height,autoHeight=False),parameterMappings=mappings)
+        widget_options = dict(position=dict(col=col,row=row,sizeX=width,sizeY=height,autoHeight=False),parameterMappings=mappings)
         widget = models.Widget.query.filter_by(dashboard_id=did,visualization_id=vis['id']).one_or_none()
         if widget:
             wid = call(f'widgets/{widget.id}',dict(options=widget_options,text=None))['id']
@@ -89,7 +89,7 @@ def configure():
             wid = call('widgets',dict(dashboard_id=did,visualization_id=vis['id'],width=1,
                                       options=widget_options,text=None))['id']
         layout.append([wid])
-    call(f'dashboards/{did}',dict(is_draft=False,layout=layout))
+    call(f'dashboards/{did}',dict(is_draft=False,layout=[layout[0],layout[1]+layout[2]]))
     dash_def = call(f'dashboards/{did}')
     token_path = dash_def.get('public_url') or call(f'dashboards/{did}/share',{})['public_url']
     samples = []
